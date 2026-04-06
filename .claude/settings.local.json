@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git mv:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(git -C /mnt/c/SRC/Jmurdocks.github.io remote -v)",
+      "Read(//home/jmurdock/.ssh/**)",
+      "Bash(git:*)",
+      "Bash(ssh:*)"
+    ]
+  }
+}
